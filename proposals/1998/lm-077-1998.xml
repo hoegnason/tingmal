@@ -1,0 +1,102 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fo">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Uppskot til løgtingslóg um broyting í løgtingslóg um granskingarráð Føroya</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Rani Høgnason Hansen</publisher>
+        <idno type="url">https://github.com/hoegnason/tingmal</idno>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+          <p>This TEI file is part of the "Tingmál" dataset of digitised Faroese parliamentary documents. The structured markup and annotations are original work by the publisher.</p>
+          <p>Original content is used here under §9 of the Faroese Copyright Act (upphavsrettarlógin), which permits reproduction of public legislative documents.</p>
+        </availability>
+        <date when="1970-01-01"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="parliamentary_document">
+          <publisher>Føroya Løgting</publisher>
+          <ref target="https://www.logting.fo/documents/4143"/>
+          <note type="source_format">PDF document, machine-readable text</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <correction>
+          <p>Automatically extracted from PDF using bill_extractor. Text content is machine-readable; no OCR was used.</p>
+        </correction>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <table rend="left align-right">
+        <row>
+          <cell rend="meta-cell">J.Nr.:</cell>
+          <cell rend="meta-cell">690-2/98</cell>
+        </row>
+        <row>
+          <cell rend="meta-cell">Viðgjørt:</cell>
+          <cell rend="meta-cell">HI/pm</cell>
+        </row>
+      </table>
+      <space dim="vertical"/>
+      <ab>
+        <ab rend="bold center">Uppskot</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">til</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">løgtingslóg um broyting í løgtingslóg um granskingarráð Føroya</ab>
+      </ab>
+      <space dim="vertical"/>
+      <div type="chapter" n="0">
+        <div type="bill-section" n="§ 1.">
+          <head rend="bold center">§ 1</head>
+          <p>
+            <seg>Í løgtingslóg nr. 56 frá 20. mai 1996 um granskingarráð verður gjørd henda broyting: § 3, stk. 3 verður orðað soleiðis:</seg>
+          </p>
+          <q>
+            <p>
+              <label rend="italic">Stk. 3.</label>
+              <s xml:id="lvwxyknibl">Formaðurin og limirnir í ráðnum verða tilnevndir fyri fýra ár og kunnu ikki sita í ráðnum longri enn 2 skeið í senn.</s>
+              <s xml:id="ocoqitbnpg">Fer limur úr ráðnum, verður nýggjur limur tilnevndur fyri restina av skeiðnum.</s>
+            </p>
+          </q>
+        </div>
+        <div type="bill-section" n="§ 2.">
+          <head rend="bold center">§ 2</head>
+          <p>
+            <s xml:id="uv3c2vrkxz">Henda lóg kemur í gildi dagin eftir, at hon er kunngjørd.</s>
+          </p>
+          <p>
+            <label rend="italic">Stk. 2.</label>
+            <s xml:id="r26tgdf36p">Tilnevning av formanni og limum í granskingarráðið sambært hesi lóg verður fyrstu ferð 1. apríl 2000.</s>
+          </p>
+        </div>
+      </div>
+      <div type="chapter">
+        <head rend="bold">Viðmerkingar</head>
+        <p>
+          <s xml:lang="fo" cert="high" xml:id="bek3yddc6b">Sambært galdandi lóg um granskingarráð skal landsstýrismaðurin tilnevna 7 limir í ráðið, harav ein teirra skal vera tilnevndur formaður.</s>
+          <s xml:lang="fo" cert="high" xml:id="isflucf2lx">Tað ráðið, sum nú situr, er tilnevnt við skrivi landsstýrismansins frá 22. august 1996 og skrivi landsstýrismansins frá 24. apríl 1998.</s>
+        </p>
+        <p>
+          <s xml:lang="fo" cert="high" xml:id="pspnjykkqe">Av tí at setanarskeiðið hjá ráðnum ikki er tíðaravmarkað í lógini, skjýtur landsstýrismaðurin upp at broyta § 3, stk. 3 soleiðis, at setanarskeiðið hjá ráðnum verður sett til 4 ár, og at nýggjur limur kann tilnevnast fyri restina av skeiðnum, um so er, at limur fer frá.</s>
+          <s xml:lang="fo" cert="high" xml:id="q4knubccct">Somuleiðis verður skotið upp, at tilnevning av granskingarráði sambært hesi lógarbroyting skal fara fram 1. apríl 2000.</s>
+        </p>
+        <p>
+          <s xml:lang="fo" cert="high" xml:id="xtxna2dnld">Lógaruppskotið varð upprunaliga lagt fram 24. februar 1998 sum løgtingsmál nr.78/1997, men datt sbrt. galdandi reglu í § 15, stk. 3 í løgtingslóg nr.103 frá 26. juli 1994 um stýrisskipan Føroya burtur vegna nýval til løgtingið í vár.</s>
+          <s xml:lang="fo" cert="high" xml:id="lkyokbv7g5">Uppskotið verður soleiðis lagt fram av nýggjum.</s>
+        </p>
+        <ab rend="underline">+ skjal.</ab>
+        <!-- TODO: fix signature extraction
+          <p>
+            <s xml:lang="fo" ><hi rend="bold">Signar á Brúnni </hi>landsstýrismaður / Petur Petersen</s>
+          </p>
+          -->
+      </div>
+    </body>
+  </text>
+</TEI>

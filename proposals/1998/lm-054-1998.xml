@@ -1,0 +1,96 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fo">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Uppskot til løgtingslóg um broyting í løgtingslóg um føroyskan happadrátt</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Rani Høgnason Hansen</publisher>
+        <idno type="url">https://github.com/hoegnason/tingmal</idno>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+          <p>This TEI file is part of the "Tingmál" dataset of digitised Faroese parliamentary documents. The structured markup and annotations are original work by the publisher.</p>
+          <p>Original content is used here under §9 of the Faroese Copyright Act (upphavsrettarlógin), which permits reproduction of public legislative documents.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="parliamentary_document">
+          <publisher>Føroya Løgting</publisher>
+          <ref target="https://www.logting.fo/documents/4037"/>
+          <note type="source_format">PDF document, machine-readable text</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <correction>
+          <p>Automatically extracted from PDF using bill_extractor. Text content is machine-readable; no OCR was used.</p>
+        </correction>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <table rend="left align-right">
+        <row>
+          <cell rend="meta-cell">J.Nr.:</cell>
+          <cell rend="meta-cell">664-1/98</cell>
+        </row>
+        <row>
+          <cell rend="meta-cell">Viðgjørt:</cell>
+          <cell rend="meta-cell">SPS/pm</cell>
+        </row>
+      </table>
+      <space dim="vertical"/>
+      <ab>
+        <ab rend="bold center">Uppskot</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">til</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">løgtingslóg um broyting í løgtingslóg um føroyskan happadrátt</ab>
+      </ab>
+      <space dim="vertical"/>
+      <div type="chapter" n="0">
+        <div type="bill-section" n="§ 1.">
+          <head rend="bold center">§ 1</head>
+          <p>
+            <s xml:id="xkqyfxe3qj">Í løgtingslóg nr. 49 frá 15. juni 1950 um føroyskan happadrátt við seinni broytingum verður § 1, litra e strikað.</s>
+          </p>
+        </div>
+        <div type="bill-section" n="§ 2.">
+          <head rend="bold center">§ 2</head>
+          <p>
+            <s xml:id="p2jvzfhwvp">Henda lóg fær gildi 1. juli 1999.</s>
+          </p>
+          <p>
+            <label rend="italic">Stk. 2.</label>
+            <s xml:id="wuhiwxl4mx">Samstundis sum henda lóg fær gildi fer danski teksturin í í løgtingslóg nr. 49 frá 15. juni 1950 við seinni broytingum úr gildi.</s>
+          </p>
+        </div>
+      </div>
+      <div type="chapter">
+        <head rend="bold">Viðmerkingar</head>
+        <p>
+          <s xml:lang="fo" cert="high" xml:id="acjt422ujo">Av vinningum av spølum, verður til landskassan, í staðin fyri vanligan inntøkuskatt, latið eitt gjald, sum er ein ávisur prosentpartur av vinninginum.</s>
+          <s xml:lang="fo" cert="high" xml:id="rw454qhiuc">Prosentparturin, sum latin verður, er ásettur bæði í burturlutingarlógini, sum alment ásetur gjald av vinningum av spølum til landskassan, og í serlóggávuni, sum regulerar økið annars.</s>
+          <s xml:lang="fo" cert="high" xml:id="zcurigjoua">Hetta er óheppi, tí tað ger, at ivi kann vera um hvør lóg, ið nýtast skal, og tí, at hetta ger, at prosentparturin, ið latast skal landskassanum, sum gjald av vinningum av spølum verður ymiskur, alt eftir hvør lóg regulerar økið annars.</s>
+          <s xml:lang="fo" cert="high" xml:id="xylzsgyum5">Tí verða ásetingarnar í verandi serlóggávu um gjald av vinningum til landskassan avtiknar soleiðis, at hereftir verða ásetingarnar um gjøld av vinningum av spølum í <hi rend="bold">einari </hi>lóg, burturlutingarlógini, sum samstundis við hesum verður løgd fyri tingið.</s>
+        </p>
+        <p>
+          <label>Til § 1.</label>
+          <s xml:lang="fo" cert="high" xml:id="o4jrtwofzh">Í uppskotinum til nýggja burturlutingarlóg er skotið upp, at gjaldið til landskassan av vinningum av øllum spølum verður tað sama fyri øll spøl, 15%.</s>
+          <s xml:lang="fo" cert="high" xml:id="bffe5itdp3">Eftir verandi happadráttarlóg er gjaldið 10%.</s>
+        </p>
+        <p>
+          <label>Til § 1.</label>
+          <s xml:lang="fo" cert="high" xml:id="ubjhfxehsb">Av teknisk fyrisitingarligum grundum verða reglurnar um gjald til landskassan í verandi lóg um føroyskan happadrátt verandi í gildi til 1. juli 1999.</s>
+        </p>
+        <!-- TODO: fix signature extraction
+          <p>
+            <s xml:lang="fo"><hi rend="bold">Høgni Hoydal</hi> landsstýrismaður / Rúni Joensen</s>
+          </p>
+          -->
+      </div>
+    </body>
+  </text>
+</TEI>
