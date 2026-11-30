@@ -1,0 +1,334 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fo">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Uppskot til løgtingslóg um minstuløn og dagstudning</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Rani Høgnason Hansen</publisher>
+        <idno type="url">https://github.com/hoegnason/tingmal</idno>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+          <p>This TEI file is part of the "Tingmál" dataset of digitised Faroese parliamentary documents. The structured markup and annotations are original work by the publisher.</p>
+          <p>Original content is used here under §9 of the Faroese Copyright Act (upphavsrettarlógin), which permits reproduction of public legislative documents.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="parliamentary_document">
+          <publisher>Føroya Løgting</publisher>
+          <ref target="https://www.logting.fo/documents/4052"/>
+          <note type="source_format">PDF document, machine-readable text</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <correction>
+          <p>Automatically extracted from PDF using bill_extractor. Text content is machine-readable; no OCR was used.</p>
+        </correction>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <standOff>
+    <seg type="sentence" resp="#rani" xml:id="kppt52pmdt">Treytin fyri, at fiskimanni er tryggjað minstaløn, er at hann er mynstraður eftir sáttmála millum Føroya Reiðarafelag og viðkomandi yrkisfeløg.</seg>
+  </standOff>
+  <text>
+    <body>
+      <table rend="left align-right">
+        <row>
+          <cell rend="meta-cell">J.Nr.:</cell>
+          <cell rend="meta-cell">1500-17/91</cell>
+        </row>
+        <row>
+          <cell rend="meta-cell">Viðgjørt:</cell>
+          <cell rend="meta-cell">EF/pm</cell>
+        </row>
+      </table>
+      <space dim="vertical"/>
+      <ab>
+        <ab rend="bold center">Uppskot</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">til</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">løgtingslóg um minstuløn og dagstudning</ab>
+      </ab>
+      <space dim="vertical"/>
+      <div type="chapter" n="0">
+        <div type="bill-section" n="§ 1.">
+          <div n="§ 1. Stk. 1.">
+            <p rend="bill-text">
+              <label rend="bold">§ 1.</label>
+              <s xml:lang="fo" cert="high" xml:id="m7letl54ln">Við tí endamáli at tryggja inntøkur fiskimanna verður landsstýrismanninum heimilað at útgjalda minstuløn og dagstudning til persónar, heimahoyrandi í Føroyum, um tað ikki er í stríð við aðrar avtalur, og sum búgva í Føroyum og vinna á føroyskum fiskiførum, sum í minsta lagi eru 30 tons, og sum hava veiðiloyvi og ikki egna í landi.</s>
+            </p>
+          </div>
+          <div n="§ 1. Stk. 2.">
+            <p rend="bill-text">
+              <label rend="italic">Stk. 2.</label>
+              <!-- <s xml:lang="fo">Minstaløn og dagstudningur kann verða útgoldin manning á fiskiførum minni enn 30 tons, sum reka fiskiskap uttanfyri føroysku landleiðirnar, um treytirnar í stk. 1 annars eru loknar</s> -->
+              <s xml:lang="fo" resp="rani" xml:id="b5xdknvtel">Minstaløn og dagstudningur kann verða útgoldin manning á fiskiførum minni enn 30 tons, sum reka fiskiskap uttanfyri føroysku landleiðirnar, um treytirnar í stk. 1 annars eru loknar.</s>
+            </p>
+          </div>
+          <div n="§ 1. Stk. 3.">
+            <p rend="bill-text">
+              <label rend="italic">Stk. 3.</label>
+              <s xml:lang="fo" cert="high" xml:id="f5a6ai7bbr">Forvinningur sambært hesi lóg er avrokningin, sum maður fær fyri hvørja veiðiferð sær.</s>
+              <s xml:lang="fo" cert="high" xml:id="oryxfu4i6a">Frítíðarløn verður ikki íroknað forvinningi.</s>
+            </p>
+          </div>
+          <div n="§ 1. Stk. 4.">
+            <p rend="bill-text">
+              <label rend="italic">Stk. 4.</label>
+              <s xml:lang="fo" cert="high" xml:id="tk7z2dfknd">Inntøka sambært hesi lóg er forvinningur íroknað minstuløn.</s>
+              <s xml:lang="fo" cert="high" xml:id="r5mhndisyg">Frítíðarløn verður ikki íroknað inntøkuni.</s>
+            </p>
+          </div>
+          <div n="§ 1. Stk. 5.">
+            <p rend="bill-text">
+              <label rend="italic">Stk. 5.</label>
+              <s xml:lang="fo" cert="high" xml:id="ba3n4vxh3h">Tons sambært hesi lóg merkir tonsatal brutto (BT) ella skrásett brutto tons (BRT), sum til eina og hvørja tíð tilskilað á skipsins málibrævi ella máliprógvi.</s>
+            </p>
+          </div>
+        </div>
+        <div type="bill-section" n="§ 2.">
+          <div n="§ 2. Stk. 1.">
+            <p rend="bill-text">
+              <label rend="bold">§ 2.</label>
+              <s xml:lang="fo" cert="high" xml:id="mgky7oulq4">Minstaløn er munurin millum forvinning og ásettu minstulønina.</s>
+              <s xml:lang="fo" cert="high" xml:id="ss2ugjhwf4">Minstalønin verður ikki skerd av manningarstudningum.</s>
+            </p>
+          </div>
+        </div>
+        <div type="bill-section" n="§ 3.">
+          <div n="§ 3. Stk. 1.">
+            <p rend="bill-text">
+              <label rend="bold">§ 3.</label>
+              <seg xml:lang="fo">Treytin fyri, at fiskimanni er tryggjað minstaløn, er:</seg>
+            </p>
+            <list>
+              <label>1)</label>
+              <item>
+                <p>
+                  <seg>At hann er mynstraður eftir sáttmála millum Føroya Reiðarafelag og viðkomandi yrkisfeløg.</seg>
+                  <s xml:id="hfeyb6ntwd">Er eingin tílíkur sáttmáli, er treytin fyri minstuløn, at mynstrað er eftir sáttmála í millum viðkomandi reiðara ella skipaeigara og viðkomandi yrkisfelag.</s>
+                </p>
+              </item>
+              <label>2)</label>
+              <item>
+                <p>
+                  <s xml:id="z7l32bhpie">Fiskimenn á fiskiskipi á føroysku landleiðunum kunnu í einum fiskiári ikki fáa minstuløn fyri fleiri dagar enn avvarðandi skip hevur fingið tillutað av fiskidøgum sambært lógini um vinnuligan fiskiskap íroknað umsettum og umbýttum fiskidøgum.</s>
+                </p>
+              </item>
+              <label>3)</label>
+              <item>
+                <p>
+                  <s xml:id="r3sagluaay">Eitt fiskiár verður roknað frá 1. september til 31. august árið eftir.</s>
+                </p>
+              </item>
+            </list>
+          </div>
+        </div>
+        <div type="bill-section" n="§ 4.">
+          <div n="§ 4. Stk. 1.">
+            <p rend="bill-text">
+              <label rend="bold">§ 4.</label>
+              <s xml:lang="fo" cert="high" xml:id="pa4esza6vx">Minstalønin er kr. 12.725,00 um mánaðin ella kr. 424,17 um dagin, hvør túrur roknaður sær.</s>
+              <s xml:lang="fo" cert="high" xml:id="x6rsn2emmv">Hvør túrur verður roknaður byrjaður, tá farið verður úr føroyskari havn, og endaður, tá komið er aftur í føroyska havn.</s>
+              <s xml:lang="fo" cert="high" xml:id="ijtu3ghrje">Landsstýrismaðurin kann seta nærri reglur um undantak frá regluni í 2. pkt.</s>
+            </p>
+          </div>
+        </div>
+        <div type="bill-section" n="§ 5.">
+          <div n="§ 5. Stk. 1.">
+            <p rend="bill-text">
+              <label rend="bold">§ 5.</label>
+              <s xml:lang="fo" cert="high" xml:id="blum7go2ev">Manning, sum mynstrar við føroyskum fiskiskipum, verður veitt dagstudning fyri tað tal av døgum, sum manningin er tryggjað minstuløn.</s>
+            </p>
+          </div>
+          <div n="§ 5. Stk. 2.">
+            <p rend="bill-text">
+              <label rend="italic">Stk. 2.</label>
+              <s xml:id="a2l2crvf4k">Dagstudningurin er í mesta lagi munurin millum 8 vanligar tímalønir í sáttmálanum millum Føroya Arbeiðarafelag mánaðarminstulønini.</s>
+              <seg>Dagstudningurin verður lækkaður eftir hesum reglum hvørja veiðiferð sær:</seg>
+            </p>
+            <list>
+              <label>1)</label>
+              <item>
+                <s xml:id="alijcioenv">Fær fiskimaður minni enn 1,5 fiskipart, verður dagstudningurin lækkaður við 55 oyrum fyri hvørja krónu, sum inntøkan fyri hvønn dagin fer upp um 1/30 av galdandi mánaðarminstuløn.</s>
+              </item>
+              <label>2)</label>
+              <item>
+                <s xml:id="d7qsza7nmd">Fær fiskimaður 1,5 fiskipart ella meira, verður dagstudningurin lækkaður við 55 oyrum av hvørjari krónu, sum inntøkan fyri hvønn dagin, frádrigin 50% av einum dagligum fiskiparti, fer upp um 1/30 av mánaðarminstulønini.</s>
+              </item>
+            </list>
+          </div>
+        </div>
+        <div type="bill-section" n="§ 6.">
+          <div n="§ 6. Stk. 1.">
+            <p rend="bill-text">
+              <label rend="bold">§ 6.</label>
+              <s xml:lang="fo" cert="high" xml:id="m3sewtm3kw">Tá fiskimenn sambært sáttmála eiga frítíðarløn av fiskiparti, minstuløn, dagstudningi og manningarstudningi, rindar Lønjavningarstovan frítíðarløn av minstulønini, dagstudninginum og manningarstudninginum sambært løgtings-lóg um frítíð við løn.</s>
+            </p>
+          </div>
+        </div>
+        <div type="bill-section" n="§ 7.">
+          <div n="§ 7. Stk. 1.">
+            <p rend="bill-text">
+              <label rend="bold">§ 7.</label>
+              <s xml:lang="fo" cert="high" xml:id="vnsds3c5as">Lønjavningarstovan umsitur skipanina við minstuløn, dagstudningi og manningar-studningi.</s>
+            </p>
+          </div>
+          <div n="§ 7. Stk. 2.">
+            <p rend="bill-text">
+              <label rend="italic">Stk. 2.</label>
+              <s xml:lang="fo" cert="high" xml:id="oj7j4gf6ap">Lønjavningarstovan kann í sambandi við útgjald av inntøkutrygd mótrokna mótvegis fiskimanni í ágóða fyri útgoldið forskot og onnur gjøld, sum Forskots-grunnurin hevur móti viðkomandi fiskimanni.</s>
+            </p>
+          </div>
+          <div n="§ 7. Stk. 3.">
+            <p rend="bill-text">
+              <label rend="italic">Stk. 3.</label>
+              <!-- <s>Heimilað verður landsstýrismanninum at áseta í kunngerð nærri reglur um mannagongdir v.m. til tess at útinna hesa lóg</s> -->
+              <s resp="rani" xml:id="nnae5j5ejn">Heimilað verður landsstýrismanninum at áseta í kunngerð nærri reglur um mannagongdir v.m. til tess at útinna hesa lóg.</s>
+            </p>
+          </div>
+        </div>
+        <div type="bill-section" n="§ 8.">
+          <div n="§ 8. Stk. 1.">
+            <p rend="bill-text">
+              <label rend="bold">§ 8.</label>
+              <s xml:lang="fo" cert="high" xml:id="d3xsdy6p5i">Um ikki harðari revsing er ásett í aðrari lóggávu, verður tann revsaður við bót, ið fremur brot á ásetingarnar í hesi lóg.</s>
+            </p>
+          </div>
+          <div n="§ 8. Stk. 2.">
+            <p rend="bill-text">
+              <label rend="italic">Stk. 2.</label>
+              <s xml:lang="fo" cert="high" xml:id="aiaeyt6dpe">Fyri brot á hesa lóg, ið verður framt av partafelagi ella øðrum løgfrøðiligum persóni, kann bótábyrgd verða áløgd felagnum sum slíkum.</s>
+            </p>
+          </div>
+          <div n="§ 8. Stk. 3.">
+            <p rend="bill-text">
+              <label rend="italic">Stk. 3.</label>
+              <s xml:lang="fo" cert="high" xml:id="k4dgkkqels">Í forskriftum, sum eru gjørdar við heimild í hesi lóg, kunnu gerast reglur um revsing við bót fyri brot á hesar forskriftir.</s>
+            </p>
+          </div>
+        </div>
+        <div type="bill-section" n="§ 9.">
+          <div n="§ 9. Stk. 1.">
+            <p rend="bill-text">
+              <label rend="bold">§ 9.</label>
+              <s xml:lang="fo" cert="high" xml:id="mls3dytyft">Henda lóg fær gildi dagin eftir, at hon er kunngjørd.</s>
+              <s xml:lang="fo" cert="high" xml:id="tr2ej7xhwj">Samstundis fer úr gildi løgtingslóg nr. lóg nr. 32 frá 27. mars 1992 við seinni broytingum.</s>
+              <seg xml:lang="fo">§ 1, stk. 2 fær tó gildi 1. januar 1998.</seg>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div type="chapter">
+        <head rend="bold">Almennar viðmerkingar</head>
+        <div type="section" n="0">
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="bqekshcqvg">Galdandi løgtingslóg um minstuløn og dagstudning er løgtingslóg nr. 32 frá 27. mars 1992 við seinni broytingum.</s>
+            <s xml:lang="fo" cert="high" xml:id="qmawjmwqot">Átta lógarbroytingar eru framdar tey seks árini, lógin hevur havt gildi.</s>
+            <s xml:lang="fo" cert="high" xml:id="exw7mikhb4">Skotið verður tí upp, at lógin verður samanskrivað í sama viðfangi, sum skotið verður upp, at aðrar neyðugar broytingar verða gjørdar í lógini.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="prk4f3j6ur">Mest átrokandi broytingin í galdandi lóg er úrslit av broytingini, sum gjørd var við løgtingslóg nr. 165 frá 29. desember 1997, ið hevði við sær, at fiskifør undir 30 tons á fiskiveiðu uttanfyri føroysku landleiðirnar ikki kunnu koma undir inntøkutrygd.</s>
+            <s xml:lang="fo" cert="high" xml:id="ruqxknpune">Broytingin í § 1, stk. 2 ger, at fiskifør minni enn 30 tons kunnu koma undir minstuløn og dagstudning, tá fiskað verður uttanfyri føroysku landleiðirnar.</s>
+          </p>
+        </div>
+        <div type="section">
+          <head rend="bold">Fíggjarligar avleiðingar</head>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="xdtqt3ayzb">Kostnaðurin av skipanini við minstuløn og dagstudningi var í 1997 umleið 44 mió. kr. og mett verður, at kostnaðurin í 1998 verður umleið 21 mió. kr.</s>
+            <s xml:lang="fo" cert="high" xml:id="kar65a3yf7">Tað er serliga tann góði fiskiskapurin og góðu fiskaprísirnir hjá feskfiskaflotanum, sum eru atvoldin til stóru minkingina í útgjaldingini av inntøkutrygd.</s>
+            <s xml:lang="fo" cert="high" xml:id="smaxr7qhzf">Fíggjarligu avleiðingarnar av broytingini í § 1, stk. 1 verða ikki mettar at verða tað stóra.</s>
+            <s xml:lang="fo" cert="high" xml:id="jl6z2zwh2v">Tað Fiskimálastýrið veit um, er ein snellubátur minni enn 30 tons, sum var undir Íslandi í summar.</s>
+          </p>
+        </div>
+        <div type="section">
+          <head rend="bold">Viðmerkingar til einstøku greinarnar</head>
+          <p>
+            <label>Ad. § 1, stk. 1.</label>
+            <s xml:lang="fo" cert="high" xml:id="yexqdps7ko">Stykkið lýsir endamálið við lógini og hvør kann fáa minstuløn og dagstudning útgoldnan.</s>
+            <s xml:lang="fo" cert="high" xml:id="lqd2zydiqb">Orðingin er hin sama sum í galdandi lóg undantikið "BRT", sum verður skotið upp at broyta til "tons".</s>
+            <s xml:lang="fo" cert="high" xml:id="hay5by53g6">Við skráseting av bátum og skipum verður mátið BRT ikki nýtt longur.</s>
+            <s xml:lang="fo" cert="high" xml:id="iwvd5fq2wg">BRT eigur tí at verða broytt til tons.</s>
+          </p>
+          <p>
+            <label>Ad. § 1, stk. 2.</label>
+            <s xml:lang="fo" cert="high" xml:id="lkani42psk">Stykkið er ikki í galdandi lóg.</s>
+            <s xml:lang="fo" cert="high" xml:id="lq3ofzpvzd">Úrslitið av broytingini, sum gjørd var við løgtingslóg nr. 165 frá 29. desember 1997, var, at fiskifør undir 30 tons á fiskiveiðu uttanfyri føroysku landleiðirnar ikki komu undir inntøkutrygd yvirhøvur.</s>
+            <s xml:lang="fo" cert="high" xml:id="xlmlkjh36x">Broytingin í § 1, stk. 2 ger, at fiskifør minni enn 30 tons kunnu koma undir minstuløn og dagstudning, tá fiskað verður uttanfyri føroysku landleiðirnar.</s>
+          </p>
+          <p>
+            <label>Ad. § 1, stk. 3 og 4.</label>
+            <s xml:lang="fo" cert="high" xml:id="srdsbzrr2r">Stykkini lýsa hugtøkini "forvinningur" og "inntøka".</s>
+            <s xml:lang="fo" cert="high" xml:id="v4ldfo3law">Orðingin er hin sama sum í galdandi lóg.</s>
+          </p>
+          <p>
+            <label>Ad. § 2.</label>
+            <s xml:lang="fo" cert="high" xml:id="svuuxvn2hp">Greinin lýsir hugtakið minstaløn.</s>
+            <s xml:lang="fo" cert="high" xml:id="hahdq7moel">Orðingin "Minstalønin verður ikki skerd av manningarstudningum" stavar frá tíðini, tá aðrir manningarstudningar t.d. kilostudningur og prísískoyti til manning vóru galdandi.</s>
+            <s xml:lang="fo" cert="high" xml:id="qbbrkmikoh">Hesir manningarstudningar skuldu ikki leggjast afturat fiskipartinum, tá minstaløn varð avroknað.</s>
+            <s xml:lang="fo" cert="high" xml:id="iccftwnj77">Tílíkir manningarstudningar eru ikki galdandi, og hevur orðingin tí ongan týdning, sum er.</s>
+            <s xml:lang="fo" cert="high" xml:id="byz5nnkcx6">Oðringin er hin sama sum í galdandi lóg.</s>
+          </p>
+          <p>
+            <label>Ad. § 3.</label>
+            <s xml:lang="fo" cert="high" xml:id="jsyymf2rrt">Greinin lýsir treytinar fyri, at fiskimanni er tryggjað minstuløn.</s>
+            <s xml:lang="fo" cert="high" xml:id="oiqnln2w24">Orðingin er hin sama sum í galdandi lóg.</s>
+          </p>
+          <p>
+            <label>Ad. § 4.</label>
+            <s xml:lang="fo" cert="high" xml:id="ofzladpzea">Greinin lýsir, hvør upphædd minstalønin er, og hvat verður roknað sum "túrur".</s>
+            <s xml:lang="fo" cert="high" xml:id="qjaytqub66">Orðingin er hin sama sum í galdandi lóg.</s>
+          </p>
+          <p>
+            <label>Ad. § 5.</label>
+            <s xml:lang="fo" cert="high" xml:id="oj4rorxxlv">Greinin lýsur, hvør upphædd dagstudningurin er, hvør treytin er fyri at dagstudningur verður veittur, og hvussu dagtudningurin verður lækkaður.</s>
+            <s xml:lang="fo" cert="high" xml:id="avho2hiarf">Orðingin er hin sama sum í galdandi lóg.</s>
+          </p>
+          <p>
+            <label>Ad. § 6.</label>
+            <s xml:lang="fo" cert="high" xml:id="jyapbxmdty">Greinin gevur heimild til, at frítíðarløn kann útgjaldast av stuðlinum sambært løgtingslóg um frítíð við løn, og er innihaldsliga tann sama, sum í galdandi lóg.</s>
+            <s xml:lang="fo" cert="high" xml:id="rfd4ssxjdv">Vísandi til uppskot til broyting av løgtingslógini um Lønjavningargrunn, har skotið verður upp at broyta heitið til Lønjavningarstovan, verður orðið “Lønjavningargrunnurin” broytt til “Lønjavningarstovan”.</s>
+          </p>
+          <p>
+            <label>Ad. § 7, stk. 1.</label>
+            <s xml:lang="fo" cert="high" xml:id="zrgxrmheka">Stykkið lýsir hvør umsitur skipanina.</s>
+            <s xml:lang="fo" cert="high" xml:id="t6zkdy7e2d">Vísandi til uppskot til broyting av løgtingslógini um Lønjavningargrunn, har skotið verður upp at broyta heitið til Lønjavningarstovan, verður orðið “Lønjavningargrunnurin” broytt til “Lønjavningarstovan”.</s>
+            <s xml:lang="fo" cert="high" xml:id="w3nig22ryu">Orðingin er annars hin sama sum í galdandi lóg.</s>
+          </p>
+          <p>
+            <label>Ad. § 7, stk. 2.</label>
+            <s xml:lang="fo" cert="high" xml:id="z47sxbxvxo">Stykkið gevur heimild til at mótrokna í ágóða fyri forskot sum Forskotsgrunnurin hevur útgoldið viðkomandi fiskimanni.</s>
+            <s xml:lang="fo" cert="high" xml:id="i5jquk7sid">Vísandi til uppskot til broyting av løgtingslógini um Lønjavningargrunn, har skotið verður upp at broyta heitið til Lønjavningarstovan, verður orðið “Lønjavningargrunnurin” broytt til “Lønjavningarstovan”.</s>
+            <s xml:lang="fo" cert="high" xml:id="mmx3v4czpx">Orðingin er annars hin sama sum í galdandi lóg.</s>
+          </p>
+          <p>
+            <label>Ad. § 7, stk. 3.</label>
+            <s xml:lang="fo" cert="high" xml:id="zczpy3vfxc">Vísandi til stýriskipanarlógina og lóg um ábyrgd landsstýrismanna verður skotið upp at heimilað landsstýrismanninum at áseta í kunngerð nærri reglur um mannagongdir v.m. til tess at útinna lógina.</s>
+            <s xml:lang="fo" cert="high" xml:id="tlmo5dhaps">Galdandi lóg sigur, at "Lønjavningargrunnurin setir í reglugerð tær gjøllaru reglurnar fyri minstulønini og hinum stuðlunum.</s>
+            <s xml:lang="fo" cert="medium" xml:id="s3zxlhunkr">Reglugerðin verður at senda landsstýrinum til góðkenningar."</s>
+          </p>
+          <p>
+            <label>Ad. § 8.</label>
+            <s xml:lang="fo" cert="high" xml:id="b4jum2pzhb">Greinin lýsir, at reglur um revsing kunnu gerast fyri brot á forskriftir, sum gjørdar eru við heimild í lógini.</s>
+            <s xml:lang="fo" cert="high" xml:id="sh3elq46ry">Orðingin er hin sama sum í galdandi lóg.</s>
+          </p>
+          <p>
+            <label>Ad. § 9.</label>
+            <s xml:lang="fo" cert="high" xml:id="goy6puxso4">Greinin lýsir, nær lógin fær gildi, og at galdandi lóg fer úr gildi.</s>
+          </p>
+          <!-- TODO: fix signature extraction
+          <p>
+            <s xml:lang="fo"><hi rend="bold">Finnbogi Arge </hi>landsstýrismaður</s>
+          </p>
+          <p>
+            <s xml:lang="fo">/ Andras Kristiansen</s>
+          </p>
+           -->
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

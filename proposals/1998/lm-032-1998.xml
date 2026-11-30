@@ -1,0 +1,850 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fo">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Uppskot til løgtingslóg um yrkisskúlar</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Rani Høgnason Hansen</publisher>
+        <idno type="url">https://github.com/hoegnason/tingmal</idno>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+          <p>This TEI file is part of the "Tingmál" dataset of digitised Faroese parliamentary documents. The structured markup and annotations are original work by the publisher.</p>
+          <p>Original content is used here under §9 of the Faroese Copyright Act (upphavsrettarlógin), which permits reproduction of public legislative documents.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="parliamentary_document">
+          <publisher>Føroya Løgting</publisher>
+          <ref target="https://www.logting.fo/documents/3939"/>
+          <note type="source_format">PDF document, machine-readable text</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <correction>
+          <p>Automatically extracted from PDF using bill_extractor. Text content is machine-readable; no OCR was used.</p>
+        </correction>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <standOff>
+
+    <!-- 
+    <p rend="bill-text">
+                <label rend="bold">§ 10.</label>
+                <seg xml:lang="fo">Skúlastjórin er dagligur leiðari stovnsins og skal ansa eftir:</seg>
+              </p>
+              <list>
+                <label>1)</label>
+                <item>
+                  <seg xml:lang="fo">at útbúgvingarnar verða framdar samsvarandi galdandi reglum</seg>
+                </item>
+                <label>2)</label>
+                <item>
+                  <seg xml:lang="fo">at undirvísingarligu viðurskiftini á skúlanum eru í lagi</seg>
+                </item>
+                <label>3)</label>
+                <item>
+                  <seg xml:lang="fo">at tann av stýrinum góðkenda rakstrarætlanin verður hildin</seg>
+                </item>
+                <label>4)</label>
+                <item>
+                  <seg xml:lang="fo">at skúlans virksemi er samsvarandi avgerðum og ásetingum stýrisins</seg>
+                </item>
+              </list>
+    -->
+
+    <seg type="sentence" resp="#rani" xml:id="vzwjciogj6">Landsstýrismaðurin kann góðkenna yrkisskúlar, hvørs endamál er at geva undirvísing í yrkisútbúgvingum eins og øðrum javnsettum útbúgvingum og skeiðvirksemi, at menna útbúgvingarvirksemi, herímillum námsfrøðiligu uppgávur skúlans, at menna tann einstaka næmingin og hjálpa viðkomandi til samfelagsliga fatan, at nøkta tørvin hjá vinnuni, tá ið ræður um fakligan førleika og almennan kunnleika.</seg>
+
+    <!-- Adapted from Viðmerkingar til hvørja einstaka lógargrein -->
+    <seg type="sentence" resp="#rani" subtype="replacement" xml:id="nj2h7vtzoq">Eyðkenni fyri ein sjálvsognarstovn er at hann hevur eitt stovnsfæ, sum óafturtøkt er útskilt frá stovnarans ella gevarans ognum.</seg>
+    <seg type="sentence" resp="#rani" subtype="replacement" xml:id="rytzpfvvlw">Eyðkenni fyri ein sjálvsognarstovn er at hann hevur eitt ella fleiri endamál, sum eru lýst í viðtøkum stovnsins, eina sjálvstøðuga og óhefta leiðslu, og at hann er ætlaður at virka í eitt langt tíðarskeið, vanliga tíðaróavmarkað.</seg>
+    <seg type="sentence" resp="#rani" subtype="replacement" xml:id="jhnd5v3jwq">Hesi skúlaheim eru knýtt at yrkisskúlunum.</seg>
+    <seg type="sentence" resp="#rani" subtype="replacement" xml:id="akssogpt4n">Hesin stuðul er treytaður av, at landsstýrismaðurin hevur góðkent møguligar ný- og útbyggingarætlanir.</seg>
+  </standOff>
+  <text>
+    <body>
+      <table rend="left align-right">
+        <row>
+          <cell rend="meta-cell">J.Nr.:</cell>
+          <cell rend="meta-cell">2116-18/96</cell>
+        </row>
+        <row>
+          <cell rend="meta-cell">Viðgjørt:</cell>
+          <cell rend="meta-cell">ID/pm</cell>
+        </row>
+      </table>
+      <space dim="vertical"/>
+      <ab>
+        <ab rend="bold center">Uppskot</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">til</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">løgtingslóg um yrkisskúlar</ab>
+      </ab>
+      <space dim="vertical"/>
+      <div type="chapter" n="0">
+        <div n="Kapittul 1">
+          <head rend="bold center">Góðkenning av yrkisskúlum o.a.</head>
+          <div type="bill-section" n="§ 1.">
+            <div n="§ 1. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 1.</label>
+                <seg xml:lang="fo">Landsstýrismaðurin kann góðkenna yrkisskúlar, hvørs endamál er</seg>
+              </p>
+              <list>
+                <label>1)</label>
+                <item>
+                  <seg>at geva undirvísing í yrkisútbúgvingum eins og øðrum javnsettum útbúgvingum og skeiðvirksemi,</seg>
+                </item>
+                <label>2)</label>
+                <item>
+                  <seg>at menna útbúgvingarvirksemi, herímillum námsfrøðiligu uppgávur skúlans,</seg>
+                </item>
+                <label>3)</label>
+                <item>
+                  <seg>at menna tann einstaka næmingin og hjálpa viðkomandi til samfelagsliga fatan,</seg>
+                </item>
+                <label>4)</label>
+                <item>
+                  <seg>at nøkta tørvin hjá vinnuni, tá ið ræður um fakligan førleika og almennan kunnleika</seg>
+                </item>
+              </list>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 2.">
+            <div n="§ 2. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="pefkoolxry">Yrkisskúlarnir skulu fylgja reglunum um næmingaupptøku, læraraførleika, próvtøku eins og øðrum ásetingum, sum av landsstýrismanninum eru ásettar at galda sambært løgtingslóg um yrkisútbúgvingar.</s>
+              </p>
+            </div>
+            <div n="§ 2. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="p75rpbjikz">Yrkisskúlarnir skulu fylgja ásetingunum um yrkisútbúgvingarráðið sambært løgtingslóg um yrkisútbúgvingar.</s>
+              </p>
+            </div>
+            <div n="§ 2. Stk. 3.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 3.</label>
+                <s xml:lang="fo" cert="high" xml:id="aasekaxz63">Yrkisskúlarnir skulu samskipa øll undirvísingarviðurskifti so væl sum til ber innanhýsis, sínámillum og við aðrar samstarvspartar.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 3.">
+            <div n="§ 3. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 3.</label>
+                <s xml:lang="fo" cert="high" xml:id="uf3dhf4gv3">Landsstýrismaðurin kann áseta treytir fyri góðkenningina.</s>
+                <s xml:lang="fo" cert="high" xml:id="w2swicmc5b">Yrkisskúlarnir verða skipaðir sum sjálvsognarstovnar, hvørs viðtøkur skulu góðkennast av landsstýrismanninum.</s>
+                <s xml:lang="fo" cert="high" xml:id="dvgjqyux2u">Landsstýrismaðurin kann áseta gjøllari reglur um karmar og innihaldið í viðtøkunum.</s>
+              </p>
+            </div>
+            <div n="§ 3. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="yn7oprhy3c">Landsstýrismaðurin kann taka aftur góðkenning av yrkisskúla, um so er, at tørvur ikki er á skúlanum.</s>
+                <s xml:lang="fo" cert="high" xml:id="q5jrbo6xzl">Somuleiðis kann ein góðkenning takast aftur, um skúli ikki heldur galdandi reglur ella givin boð.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 4.">
+            <div n="§ 4. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 4.</label>
+                <s xml:lang="fo" cert="high" xml:id="edsabproto">Landsstýrismaðurin kann nokta fyri, at ein yrkisskúli leggur niður ella tekur av góðkendar útbúgvingar.</s>
+              </p>
+            </div>
+            <div n="§ 4. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="khds3srgsj">Verður ein yrkisskúli tikin av, skulu ognir skúlans latast til undirvísingar- og útbúgvingarendamál í samsvari við viðtøkurnar hjá avvarðandi skúla.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 5.">
+            <div n="§ 5. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 5.</label>
+                <s xml:lang="fo" cert="high" xml:id="wxavbu45wd">Landsstýrismaðurin hevur eftirlit við og leiðbeinir yrkisskúlarnar og kann í hesum sambandi biðja um allar neyðugar upplýsingar um útbúgvingar, næmingar, lærarar og skúlans rakstur.</s>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div n="Kapittul 2">
+          <head rend="bold center">Leiðsluviðurskifti</head>
+          <div type="bill-section" n="§ 6.">
+            <div n="§ 6. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 6.</label>
+                <s xml:lang="fo" cert="high" xml:id="rdqxomxkid">Eitt stýri verður valt við hvønn sjálvsognarstovn.</s>
+                <s xml:lang="fo" cert="high" xml:id="smdr35f2pj">Stýrið hevur 6 limir, sum verða valdir fyri 4 ár.</s>
+                <s xml:lang="fo" cert="high" xml:id="shqvkaqniw">Fyri hvønn stýrislim verður ein varalimur valdur.</s>
+              </p>
+            </div>
+            <div n="§ 6. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <seg xml:lang="fo">Limirnir í stýrinum verða valdir soleiðis:</seg>
+              </p>
+              <list>
+                <label>1)</label>
+                <item>
+                  <s xml:id="ouiccdtoue">Viðkomandi yrkisfeløg á arbeiðsmarknaðinum velja tilsamans 4 limir við javnstórari umboðan av arbeiðsgevarum og løntakarum.</s>
+                </item>
+                <label>2)</label>
+                <item>
+                  <s xml:id="lwliwxpu75">Kommunan, har skúlin hoyrir heima, velur 1 lim.</s>
+                </item>
+                <label>3)</label>
+                <item>
+                  <s xml:id="l7s6hbtnwf">Starvsfólk skúlans velja 1 lim.</s>
+                </item>
+              </list>
+            </div>
+            <div n="§ 6. Stk. 3.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 3.</label>
+                <s xml:lang="fo" cert="high" xml:id="hx7h4pqagu">Eitt umboð fyri næmingaráðið luttekur á stýrisfundum uttan atkvøðurætt.</s>
+              </p>
+            </div>
+            <div n="§ 6. Stk. 4.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 4.</label>
+                <s xml:lang="fo" cert="high" xml:id="sfi5ybenvs">Skúlastjórin er skrivari stýrisins og luttekur uttan atkvøðurætt á stýrisfundum.</s>
+              </p>
+            </div>
+            <div n="§ 6. Stk. 5.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 5.</label>
+                <s xml:lang="fo" cert="high" xml:id="yhfybfawdo">Tá eitt stýri er valt, skal tað boða landsstýrismanninum frá, hvørjir limirnir í stýrinum eru.</s>
+                <s xml:lang="fo" cert="high" xml:id="vkgjundzji">Broytingar í samansetingini av stýrinum skulu somuleiðis boðast landsstýrismanninum.</s>
+              </p>
+            </div>
+            <div n="§ 6. Stk. 6.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 6.</label>
+                <s xml:lang="fo" cert="high" xml:id="pqlwtmim4c">Landsstýrismaðurin kann í serligum føri góðkenna eina aðra samanseting av stýrinum enn ta í stk. 1 og 2 nevndu.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 7.">
+            <div n="§ 7. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 7.</label>
+                <s xml:lang="fo" cert="high" xml:id="gaoqadozgd">Stýrið er ovasta leiðsla á skúlanum og virkar samsvarandi viðtøkum stovnsins.</s>
+                <s xml:lang="fo" cert="high" xml:id="lfy6q6hpf2">Eftir tilmæli skúlastjórans staðfestir stýrið virksemið í einum skúlaári, eins og tað skal góðkenna skúlans rakstrarætlan og roknskap.</s>
+              </p>
+            </div>
+            <div n="§ 7. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="fd3d2vv332">Stýrið ger av eftir tilmæli skúlastjórans, hvørjar góðkendar yrkisútbúgvingar og hvat skeiðvirksemi, skúlin skal bjóða.</s>
+              </p>
+            </div>
+            <div n="§ 7. Stk. 3.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 3.</label>
+                <s xml:lang="fo" cert="high" xml:id="wgcmq2tsnm">Stýrið skal ansa eftir, at virksemið verður so fjøltáttað sum til ber, og at tað í størstan mun tryggjar vinnuni og tí einstaka atgongd til grundútbúgvingar, eftirútbúgvingar og framhaldsútbúgvingar innan virkisøki skúlans.</s>
+              </p>
+            </div>
+            <div n="§ 7. Stk. 4.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 4.</label>
+                <s xml:lang="fo" cert="high" xml:id="f7tx76lrvi">Stýrið tekur avgerð eftir tilmæli skúlastjórans, um skúlin skal fara undir annað útbúgvingarvirksemi móti brúkaragjaldi, enn tað, sum nevnt er frammanfyri.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 8.">
+            <div n="§ 8. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 8.</label>
+                <s xml:lang="fo" cert="high" xml:id="wz6npaupuf">Landsstýrismaðurin setir og loysir úr starvi skúlastjóran eftir tilmæli frá stýrinum.</s>
+                <s xml:lang="fo" cert="high" xml:id="ovpiss24v7">Stýrið setir og loysir úr starvi lærarar í føstum starvi eftir tilmæli frá skúlastjóranum.</s>
+                <s xml:lang="fo" cert="high" xml:id="wayljpgc25">Skúlastjórin setir og loysir úr starvi onnur starvsfólk skúlans.</s>
+              </p>
+            </div>
+            <div n="§ 8. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="jzywmdvr6b">Stýrið kann áseta nærri reglur fyri virkisøki stýrisins og skúlastjórans.</s>
+                <s xml:lang="fo" cert="high" xml:id="zvinkujhjc">Tað hevur heimild til at geva skúlastjóranum fulltrú at taka sær av ávísum uppgávum, sum eru álagdar stýrinum.</s>
+              </p>
+            </div>
+            <div n="§ 8. Stk. 3.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 3.</label>
+                <s xml:lang="fo" cert="high" xml:id="v4jdupbsq2">Stýrið setir og loysir úr starvi grannskoðara skúlans.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 9.">
+            <div n="§ 9. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 9.</label>
+                <s xml:lang="fo" cert="high" xml:id="u6ybhpgiic">Stýrið hevur mótvegis landsstýrismanninum ábyrgdina av rakstri skúlans.</s>
+              </p>
+            </div>
+            <div n="§ 9. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="jsqm6ztixu">Um stýrið við sínum avgerðum setir skúlans framhald í vanda, kann landsstýrismaðurin avgera, at stýrið beinanvegin fer frá, og hann kann í hesum sambandi tilnevna eitt fyribils stýri, til eitt nýtt stýri er valt eftir skúlans viðtøkum.</s>
+              </p>
+            </div>
+            <div n="§ 9. Stk. 3.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 3.</label>
+                <s xml:lang="fo" cert="high" xml:id="w6kiipe44g">Um stýrið ikki fylgir boðum frá landsstýrismanninum um rætting av nærri ásettum viðurskiftum, kann landsstýrismaðurin avgera 1) at uppgávurnar hjá stýrinum heilt ella partvíst verða røktar av persónum, sum landsstýrismaðurin hevur tilnevnt, ella 2) at stýrið fer frá, so at eitt nýtt stýri kann verða valt eftir viðtøkum skúlans.</s>
+              </p>
+            </div>
+            <div n="§ 9. Stk. 4.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 4.</label>
+                <s xml:lang="fo" cert="high" xml:id="zycaevan6l">Avgerð um at reisa rættarsøk móti stýrislimum, leiðslu, grannskoðarum ella øðrum orsakað av tapi, sum skúlanum hevur verið fyri, kann vera tikin av stýrinum ella landsstýrismanninum.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 10.">
+            <div n="§ 10. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 10.</label>
+                <seg xml:lang="fo">Skúlastjórin er dagligur leiðari stovnsins og skal ansa eftir:</seg>
+              </p>
+              <list>
+                <label>1)</label>
+                <item>
+                  <seg xml:lang="fo">at útbúgvingarnar verða framdar samsvarandi galdandi reglum</seg>
+                </item>
+                <label>2)</label>
+                <item>
+                  <seg xml:lang="fo">at undirvísingarligu viðurskiftini á skúlanum eru í lagi</seg>
+                </item>
+                <label>3)</label>
+                <item>
+                  <seg xml:lang="fo">at tann av stýrinum góðkenda rakstrarætlanin verður hildin</seg>
+                </item>
+                <label>4)</label>
+                <item>
+                  <seg xml:lang="fo">at skúlans virksemi er samsvarandi avgerðum og ásetingum stýrisins</seg>
+                </item>
+              </list>
+            </div>
+            <div n="§ 10. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="ma4ydq45kz">Skúlastjórin letur stýrinum uppskot til virksemi skúlans fyri komandi rakstrarár.</s>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div n="Kapittul 3">
+          <head rend="bold center">Stuðul</head>
+          <div type="bill-section" n="§ 11.">
+            <div n="§ 11. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 11.</label>
+                <s xml:lang="fo" cert="high" xml:id="nnh73yhblm">Landsstýrismaðurin útvegar stuðul til skúlans fyrisiting, leiðslu, rakstur av bygningum o.ø.</s>
+              </p>
+            </div>
+            <div n="§ 11. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:id="xtshobwbxt">Landsstýrismaðurin útvegar góðkendum sjálvsognarstovni sambært hesi lóg stuðul til rakstur av skúlaheimi.</s>
+              </p>
+            </div>
+            <div n="§ 11. Stk. 3.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 3.</label>
+                <s xml:lang="fo" cert="high" xml:id="piy7tazllw">Landsstýrismaðurin kann útvega góðkendum sjálvsognarstovni sambært hesi lóg stuðul til ný- ella umbygging av skúla ella skúlaheimi, stuðul til rentur og avdráttir av lánum og stuðul til útgerð til undirvísingarvirksemi.</s>
+              </p>
+            </div>
+            <div n="§ 11. Stk. 4.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 4.</label>
+                <s xml:lang="fo" cert="high" xml:id="f3fqfcvw4x">Landsstýrismaðurin kann veita hesum yrkisskúlum og skúlaheimum trygd fyri lánum, sum eru tikin til ein part av skjalprógvaðum útreiðslum til ný- ella umbygging.</s>
+                <s xml:lang="fo" cert="high" xml:id="x6a7p7i4am">Parturin verður ásettur á árligum fíggjarløgtingslógum.</s>
+              </p>
+            </div>
+            <div n="§ 11. Stk. 5.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 5.</label>
+                <s xml:lang="fo" cert="high" xml:id="vnudt7vov4">Landsstýrismaðurin kann áseta nærri reglur fyri tí í stk. 4 nevndu veiting av trygd.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 12.">
+            <div n="§ 12. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 12.</label>
+                <s xml:lang="fo" cert="high" xml:id="wsnjm7cuhh">Landsstýrismaðurin kann halda aftur ella taka aftur stuðul, møguliga krevja stuðul afturgoldnan, um treytir fyri veiting av stuðli ikki verða hildnar.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 13.">
+            <div n="§ 13. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 13.</label>
+                <s xml:lang="fo" cert="high" xml:id="sm4fuspmyq">Kommunur kunnu lata stuðul til løguútreiðslur, tá yrkisskúli verður stovnaður, um- ella útbygdur.</s>
+                <s xml:lang="fo" cert="high" xml:id="ilnbpwm4wj">Stuðulin kann ikki verða latin sum lán.</s>
+              </p>
+            </div>
+            <div n="§ 13. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="lgqayqlhjq">Rakstrarstuðul til lærlingaundirvísing verður rindaður við 80% frá landskassanum og 20% frá kommununum.</s>
+              </p>
+            </div>
+            <div n="§ 13. Stk. 3.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 3.</label>
+                <s xml:lang="fo" cert="high" xml:id="giwp2d3e5s">Kommununnar partur av útreiðslunum til lærlingalæruna, smb. stk. 2, verður í fyrsta umfari at leggja út úr landskassanum og síðan býta millum kommunurnar eftir heimstaðnum, lærlingarnir høvdu, tá teir byrjaðu skúlan.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 14.">
+            <div n="§ 14. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 14.</label>
+                <s xml:lang="fo" cert="high" xml:id="qxfulof4tp">Landsstýrismaðurin útvegar góðkendum sjálvsognarstovni rakstrarstuðul til alment góðkent undirvísingarvirksemi, sambært § 1, uttan so er, at tilskot til hesar útreiðslur verður veitt eftir viðkomandi útbúgvingarlóg.</s>
+              </p>
+            </div>
+            <div n="§ 14. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="wirh5p46jw">Landsstýrismaðurin ásetur nærri reglur um tey í stk. 1 nevndu viðurskifti.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 15.">
+            <div n="§ 15. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 15.</label>
+                <s xml:lang="fo" cert="high" xml:id="j66ltygap7">Landsstýrismaðurin kann áseta reglur um stødd á og mannagongd fyri luttakaragjaldi fyri undirvísing og øðrum virksemi, sum ikki eru stuðulsheimilað eftir hesi lóg.</s>
+              </p>
+            </div>
+            <div n="§ 15. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:id="t2uhvjvzxb">Tá yrkisskúlin bjóðar út skeið ella annað virksemi, sum inntøkufíggjað virksemi, skal hann fylgja góðum marknaðarrøktarsiði og má ikki volda øðrum útbjóðarum avlagandi kapping.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 16.">
+            <div n="§ 16. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 16.</label>
+                <s xml:lang="fo" cert="high" xml:id="p6lhkxzvll">Landsstýrismaðurin kann heilt ella lutvíst lata stuðul til menningar- ella royndarvirksemi ella til onnur, serlig endamál og íverksetan av nýggjum útbúgvingum í teimum í § 1 nevndu skúlum.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 17.">
+            <div n="§ 17. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 17.</label>
+                <!-- <s xml:lang="fo">Lønar-, setanar- og pensiónsviðurskifti hjá starvsfólkunum í yrkisskúlunum skulu fylgja teimum reglum, sum landsstýrið hevur avtalað ella ásett .</s> -->
+                <s xml:lang="fo" resp="rani" xml:id="dxxuiye477">Lønar-, setanar- og pensiónsviðurskifti hjá starvsfólkunum í yrkisskúlunum skulu fylgja teimum reglum, sum landsstýrið hevur avtalað ella ásett.</s>
+              </p>
+            </div>
+          </div>
+          <div type="bill-section" n="§ 18.">
+            <div n="§ 18. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 18.</label>
+                <s xml:lang="fo" cert="high" xml:id="hx6xggd72y">Landsstýrismaðurin kann gera av, at yrkisskúlar skulu hava felags fyrisitingarliga skipan.</s>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div n="Kapittul 4">
+          <head rend="bold center">Roknskapur og grannskoðan</head>
+          <div type="bill-section" n="§ 19.">
+            <div n="§ 19. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 19.</label>
+                <s xml:lang="fo" cert="high" xml:id="s4nhf4hqdi">Roknskapurin hjá sjálvsognarstovni sambært hesi lóg skal gerast og setast upp samsvarandi ásetingunum um almennar roknskapir.</s>
+              </p>
+            </div>
+            <div n="§ 19. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:lang="fo" cert="high" xml:id="osduo7ge4m">Roknskapur stovnsins skal grannskoðast av løggildum grannskoðara.</s>
+                <s xml:lang="fo" cert="high" xml:id="eztfzevack">Grannskoðaður roknskapur og grannskoðarafrágreiðing skal sendast landsstýrismanninum.</s>
+              </p>
+            </div>
+            <div n="§ 19. Stk. 3.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 3.</label>
+                <s xml:lang="fo" cert="high" xml:id="mu2v7tkert">Grannskoðanardeild landskassans kann í sambandi við landsgrannskoðanina biðja um upplýsingar beinleiðis frá stýrinum.</s>
+              </p>
+            </div>
+            <div n="§ 19. Stk. 4.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 4.</label>
+                <s xml:lang="fo" cert="high" xml:id="dbud3544ii">Um tað í grannskoðarafrágreiðingini, smb. stk. 2, verður víst á lógarbrot ella onnur óreglulig viðurskifti í sambandi við umsitingina av skúlans ognum, skal landsstýrismaðurin alt fyri eitt, um grannskoðanin gevur orsøk til tess, seta í verk tiltøk, sum aftur tryggja lóglig viðurskifti og fullgóða umsiting.</s>
+                <s xml:lang="fo" cert="high" xml:id="qe4cpnzyle">Sama er eisini galdandi, um landsstýrismaðurin á annan hátt verður gjørdur kunnugur við nevndu viðurskifti.</s>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div n="Kapittul 6">
+          <head rend="bold center">Gildissetan</head>
+          <div type="bill-section" n="§ 21.">
+            <div n="§ 21. Stk. 1.">
+              <p rend="bill-text">
+                <label rend="bold">§ 21.</label>
+                <s xml:lang="fo" cert="high" xml:id="sgplovjfyi">Henda lóg kemur í gildi 1. januar 1999.</s>
+              </p>
+            </div>
+            <div n="§ 21. Stk. 2.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 2.</label>
+                <s xml:id="zp7rafvguj">Verandi stýri/nevndir fyri sjálvsognarstovnarnar sum henda lóg fevnir um, sita til 1. apríl 1999, tá nýggj stýri verða vald samsvarandi hesi lóg.</s>
+              </p>
+            </div>
+            <div n="§ 21. Stk. 3.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 3.</label>
+                <s xml:id="ioahlcfolg">Verandi viðtøkur stovnanna galda til 1. apríl 1999, tá nýggjar viðtøkur samsvarandi hesi lóg skulu verða latnar landsstýrismanninum til góðkenningar.</s>
+              </p>
+            </div>
+            <div n="§ 21. Stk. 4.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 4.</label>
+                <seg>Í løgtingslóg nr. 58 frá 2. oktober 1978 um skúlafyrisiting við seinni broytingum verða gjørdar hesar broytingar:</seg>
+              </p>
+              <list>
+                <label>1)</label>
+                <item>
+                  <s xml:id="rx3cxbzvpa">Kapittul 5 (§§ 23-26) verður strikað.</s>
+                </item>
+                <label>2)</label>
+                <item>
+                  <seg>Í § 28 stk. 1 verða orðini “ella sjálvseigandi undirvísingarstovnar” strikað.</seg>
+                </item>
+                <label>3)</label>
+                <item>
+                  <seg>Í § 30 stk. 1 verða orðini “og við sjálveigandi undirvísingarstovnar” strikað.</seg>
+                </item>
+                <label>4)</label>
+                <item>
+                  <seg>Í § 31 stk. 1 verða orðini “ella sjálveigandi undirvísingarstovni” strikað.</seg>
+                </item>
+              </list>
+            </div>
+            <div n="§ 21. Stk. 5.">
+              <p rend="bill-text">
+                <label rend="italic">Stk. 5.</label>
+                <s xml:id="c42dsmijyx">Løgtingslóg nr. 55 frá 14. desember 1965 um býti av kommununnar parti av útreiðslunum til lærlingalæruna fer úr gildi.</s>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div type="chapter">
+        <head rend="bold">Almennar viðmerkingar</head>
+        <div type="section" n="0">
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="ll6preaoxv">Galdandi lógir og reglur um verandi yrkisskúlar (t.e. handils- og tekniskar skúlar, sum eru sjálvsognarstovnar) eru løgtingslóg nr. 58 frá 2. oktober 1978 um skúlafyrisiting við seinni broytingum, rammulóg “lov nr. 54 af 14. februar 1979 for Færøerne om handelsskoler, tekniske skoler samt maskinmester- og maskinistskoler, som sat i kraft på Færøerne ved bkg. nr. 363 af 9. august 1979” við seinni broytingum og viðtøkur skúlanna.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="qxskcl2tas">Sum er hevur landsstýrismaðurin heimild at góðkenna yrkisskúlarnar og viðtøkur teirra.</s>
+            <s xml:lang="fo" cert="high" xml:id="lv7536aqwv">Hesir skúlar verða leiddir av einum fyristøðumanni og eru undir eftirliti av einum serligum stýri.</s>
+            <s xml:lang="fo" cert="high" xml:id="do4a3zw4or">Sambært viðtøkunum skipar nevndin seg sjálv.</s>
+            <s xml:lang="fo" cert="high" xml:id="qt7rjubebl">Nevndin gevur landsstýrismanninum tilmæli um undirvísingarætlan, setan av fyristøðumanni og lærarum og loysn úr starvi av teimum.</s>
+            <s xml:lang="fo" cert="high" xml:id="yj76dto2e4">Somuleiðis ger nevndin í samráð við lærararáðið árliga fíggjarætlan fyri skúlan.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="b5uheshryn">Hildið verður, at lógin um skúlafyrisiting ikki hevur fevnt um viðurskiftini hjá sjálvsognarstovnum í nóg stóran mun.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="uphllaqeyu">Í hesum lógaruppskotinum verður mælt til, at øll stýringin av yrkisskúlunum kemur inn í hesa lógina.</s>
+            <s xml:lang="fo" cert="high" xml:id="co4ep43nlr">Sosstatt verða tilsvarandi reglurnar í lógini um skúlafyrisiting strikaðar.</s>
+            <s xml:lang="fo" cert="high" xml:id="huqctdeohw">Lógargrundarlagið verður felags fyri allar yrkisskúlar, talan er um eina dagføring av skipanini, so hon lýkur neyðug og tíðarhóskandi krøv, sum í størst møguligan mun eru lagað til galdandi játtanar- og roknskaparkrøv.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="yhuf4jeabk">Yrkisskúlarnir verða framhaldandi skipaðir sum sjálvsognarstovnar.</s>
+            <s xml:lang="fo" cert="high" xml:id="bw26ybu5nt">Fyrimunirnir við at skipa ein yrkisskúla á henda hátt eru m.a., at stýringin av skúlunum verður miðfirrað, og at vinnulívið sjálvt fær ábyrgdina fyri virksemi skúlans.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="jlhdovcxmr">Sambært fyriliggjandi uppskoti er skúlastjórin dagligur leiðari á stovninum.</s>
+            <s xml:lang="fo" cert="high" xml:id="igtcwr53a3">Hann verður bæði settur og loystur úr starvi av landsstýrismanninum eftir tilmæli frá skúlastýrinum.</s>
+            <s xml:lang="fo" cert="high" xml:id="guvw4sw3cb">Skúlastýrið setir og loysir úr starvi lærarar í føstum starvi eftir tilmæli frá skúlastjóranum, meðan skúlastjórin setir og loysir úr starvi onnur starvsfólk skúlans.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="jmzvacw7kz">Fyri hvønn skúla verður valt eitt stýri, sum er ovasta leiðsla á skúlanum.</s>
+            <s xml:lang="fo" cert="high" xml:id="bb3ltqbdlk">Tað verður valt av viðkomandi yrkisfeløgum á arbeiðmarknaðinum, starvsfólkum skúlans og kommununi, har skúlin hoyrir heima.</s>
+            <s xml:lang="fo" cert="high" xml:id="jxcdvdndsk">Stýrið, sum hevur 6 limir, velur sjálvt sín formann og varaformann millum sínar limir.</s>
+            <s xml:lang="fo" cert="high" xml:id="tbqu7b624r">Tess virki er óheft av landsins myndugleikum og pørtunum á arbeiðsmarknaðinum.</s>
+            <s xml:lang="fo" cert="high" xml:id="jv2t5xxogg">Men stýrið hevur tó ábyrgd í málum viðvíkjandi útbúgvingum og rakstri skúlans mótvegis landsstýrismanninum í undirvísingarmálum.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="llvhfxts4b">Um eitt stýri við sínum avgerðum setir skúlans framhald í vanda, kann landsstýrismaðurin avgera, at stýrið fer frá, og hann kann í hesum sambandi tilnevna eitt fyribils stýri, til eitt nýtt stýri er valt eftir skúlans viðtøkum.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="evehburdkw">Somuleiðis er ásett, at um stýrið ikki fylgir landsstýrismansins boðum um rætting av nærri ásettum viðurskiftum, kann landsstýrismaðurin avgera, annaðhvørt at uppgávurnar hjá stýrinum heilt ella partvís verða røktar av persónum, sum hann hevur tilnevnt, ella avgera, at stýrið fer frá, so at eitt nýtt stýri kann verða valt eftir viðtøkum skúlans.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="rnprip6wfm">Allar veitingar til omanfyri nevndu sjálvsognarstovnar verða veittar sum stuðul, sum skúlarnir og skúlaheimini sjálv skulu húsast við.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="ofee6ixgz4">Lógaruppskotið fer ikki at hava nakran fíggjarligan meirkostnað fyri landskassan.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="zsxofkk4px">Ein listi yvir almennar stovnar o.o., ið hava havt uppskotið til ummælis, er hjálagdur.</s>
+            <s xml:lang="fo" cert="high" xml:id="eabmwwbly7">Høvuðsinnihaldið í ummælunum er í størst møguligan mun sett inn í lógaruppskotið.</s>
+          </p>
+        </div>
+      </div>
+      <div type="chapter">
+        <head rend="bold">Serligar viðmerkingar</head>
+        <div type="section">
+          <head rend="bold">Viðmerkingar til hvørja einstaka lógargrein</head>
+          <p>
+            <label>Ad. § 1.</label>
+            <s xml:lang="fo" cert="high" xml:id="jesx5rccdp">Landsstýrismanninum verður smb. § 2 í rammulóg nr. 54 frá 14. februar 1979 heimilað at skipa fyri lóg um yrkisskúlar.</s>
+            <s xml:lang="fo" cert="high" xml:id="bgldflz6qc">Yrkisskúlar, sum higartil hava fingið játtan á fíggjarløgtingslógini til alment góðkent virksemi, eru at rokna sum góðkendir, tá ið henda lóg er komin í gildi.</s>
+          </p>
+          <p>
+            <label>Ad. § 2.</label>
+            <s xml:lang="fo" cert="high" xml:id="ezm7qip25c">Galdandi reglur hesum viðvíkjandi eru í høvuðsheitum ásettar í útbúgvingarkunngerðum ella serligum kunngerðum.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <label>Ad. § 3.</label>
+            <seg xml:lang="fo">Eyðkenni fyri ein sjálvsognarstovn: <hi rend="bold">1)</hi> hann hevur eitt stovnsfæ, sum óafturtøkt er útskilt frá stovnarans ella gevarans ognum, <hi rend="bold">2)</hi> hann hevur eitt ella fleiri endamál, sum eru lýst í viðtøkum stovnsins, <hi rend="bold">3)</hi> hann hevur eina sjálvstøðuga, óhefta leiðslu, <hi rend="bold">4)</hi> hann er ætlaður at virka í eitt langt tíðarskeið, vanliga tíðaróavmarkað.</seg>
+            <s xml:lang="fo" cert="high" xml:id="rfrzxphm6k">Men tað kann eisini verða ásett í viðtøkunum, at skeiðið er tíðaravmarkað.</s>
+            <label>(Smb. stk. 1).</label>
+            <s xml:lang="fo" cert="high" xml:id="mx5ptxcdep">Tað eru yrkisskúlarnir, sum skulu gera viðtøkurnar, sum smb. § 21, stk. 3 verða sendar landsstýrismanninum til góðkenningar.</s>
+            <label>(Smb. stk. 1).</label>
+            <s xml:lang="fo" cert="high" xml:id="iw2hgyfkgb">Talan kann verða um vantandi næminga- ella lærlingaundirtøku.</s>
+            <seg xml:lang="fo">Ella radikalt broytt krøv til førleika/kvalifikatiónir á arbeiðsmarknaðinum, at brúk ikki er ikki fyri skúlanum.</seg>
+            <label>(Smb. stk. 2).</label>
+          </p>
+          <p>
+            <label>Ad. § 4.</label>
+            <s xml:lang="fo" cert="high" xml:id="br5bnxat73">Um stýrið á skúlanum metir, at yrkisskúli/útbúgving - t.d. av fíggjarligum orsøkum - skal niðurleggjast, kann landsstýrismaðurin forða tí, um hann metir, at tørvur er á skúlanum/útbúgvingini.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="wzcmzfz7q3">Er talan sum heild um at stovna, leggja niður ella at taka av útbúgvingar, skal yrkisútbúgvingarráðið gera tilmæli hesum viðvíkjandi.</s>
+            <label>(Smb. stk. 2).</label>
+          </p>
+          <p>
+            <label>Ad. § 5.</label>
+            <s xml:lang="fo" cert="high" xml:id="xqeaihydc4">Viðkomandi undirvísingarstýri undir avvarðandi landsstýrismanni hevur tað yvirskipaða eftirlitið við øllum yrkisskúlum.</s>
+            <s xml:lang="fo" cert="high" xml:id="p2lmalowf6">Talan er bert um hagtalsupplýsingar um lærarar og næmingar.</s>
+            <s xml:lang="fo" cert="high" xml:id="bfycwljlbv">Talan er <hi rend="underline">ikki</hi> um <hi rend="underline">persónligar upplýsingar</hi>.</s>
+          </p>
+          <p>
+            <label>Ad. § 6.</label>
+            <s xml:lang="fo" cert="high" xml:id="cnzpbglf7v">Valskeiðið sum stýrislimur er vanliga 4 ár og gongur frá fyrsta 1. apríl eftir hvørt kommunuval.</s>
+            <s xml:lang="fo" cert="high" xml:id="ssfsqzsudw">Val til stýrið fer fyrst fram, tá ið henda lóg er lýst at hava gildi og gongur til 1. apríl eftir komandi kommunuval.</s>
+            <s xml:lang="fo" cert="high" xml:id="xhhe6kobkv">Eingin kann verða valdur til stýrislim, eftir at hava fylt 67 ár.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <seg xml:lang="fo">Stýrislimirnir verða valdir soleiðis:</seg>
+          </p>
+          <p>
+            <s xml:id="zvqqfqzwaq">Eru viðkomandi yrkisfeløg limir í meginfelag, velur meginfelagið umboðini eftir somu reglum, sum eru galdandi við líknandi umboðsval.</s>
+            <s xml:lang="fo" cert="high" xml:id="n5c3jfo4av">Umboð fyri kommunu verður valt av sitandi bý- ella bygdarráði eftir somu reglum, sum eru galdandi fyri líknandi umboðsval.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="vg2xkc5rfk">Umboð fyri starvsfólk skúlans verður valt á einum fundi fyri starvsfólkum.</s>
+            <s xml:lang="fo" cert="high" xml:id="fg7c2uaar6">Fundurin skal skrivliga verða fráboðaður øllum starvsfólkum í minsta lagi 3 vikur fyri fundardagin.</s>
+            <label>(Smb. stk. 2).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="xa5qq3m2tm">Umboð ráðsins verður valt av sitandi ráði eftir somu reglum sum eru galdandi við líknandi umboðsval.</s>
+            <label>(Smb. stk. 3).</label>
+          </p>
+          <p>
+            <label>Ad. § 7.</label>
+            <s xml:lang="fo" cert="high" xml:id="xx4qglxfnq">Stýrið virkar í samsvari við tær viðtøkur, sum eru galdandi fyri skúlan.</s>
+            <s xml:lang="fo" cert="high" xml:id="rr3sffk7m7">Stýrið er tó undirlagt teimum heimildum, sum liggja hjá yrkisútbúgvingarráðnum og landsstýrismanninum.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="sq455ezav5">Við góðkendar yrkisútbúgvingar verður meint við útbúgvingar, sum landsstýrismaðurin, smb. § 5, stk. 1 í løgtingslóg um yrkisútbúgvingar, hevur sett á stovn.</s>
+            <label>(Smb. stk. 2).</label>
+          </p>
+          <p>
+            <label>Ad. § 8.</label>
+            <s xml:lang="fo" cert="high" xml:id="go7givoyc2">Stýrið kann tó ikki geva skúlastjóra heimildir, um ásett er í lóg ella kunngerð, at nevndu heimildir liggja hjá stýrinum ella yrkisútbúgvingarráðnum.</s>
+            <label>(Smb. stk. 2).</label>
+          </p>
+          <p>
+            <label>Ad. § 9.</label>
+            <s xml:lang="fo" cert="high" xml:id="rj5wuaw6aj">Stýrisins evsta ábyrgd er staðfest her.</s>
+            <s xml:lang="fo" cert="high" xml:id="agwzq2hvlq">Fyri stýrislimir galda vanligar, føroyskar reglur um endurgjaldsábyrgd.</s>
+            <s xml:lang="fo" cert="high" xml:id="xwti6smrg4">Men teir kunnu ikki ábyrgjast persónliga fyri skúlans fíggjarligu skuldbinding.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="b6t7dnv3wr">Hesi stykki geva landsstýrismanninum heimild til - í serstøkum føri - at seta eina tíðaravmarkaða fyribilsskipan í verk.</s>
+            <label>(Smb. stk. 2-3).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="jy4hx6nejf">Talan er ikki um eina herðing av vanligu ábyrgdini hjá stýrislimunum.</s>
+            <label>(Smb. stk. 4).</label>
+          </p>
+          <p>
+            <label>Ad. § 10.</label>
+            <s xml:lang="fo" cert="high" xml:id="kmmtdticso">Skúlastjórin er dagligur leiðari skúlans og er undir ábyrgd stýrisins.</s>
+          </p>
+          <p>
+            <label>Ad. § 11.</label>
+            <s xml:lang="fo" cert="high" xml:id="fpf4evrdvb">Talan er um fastar útreiðslur, sum eru óheftar av næminga- ella flokkatali.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <seg xml:lang="fo" cert="high">Hesi skúlaheim eru knýtt at yrkisskúlunum (Smb. stk. 2).</seg>
+          </p>
+          <p>
+            <seg xml:lang="fo" cert="high">Hesin stuðul er treytaður av, at landsstýrismaðurin hevur góðkent møguligar ný- og útbyggingarætlanir (Smb. stk. 3).</seg>
+          </p>
+          <p>
+            <label>Ad. § 12.</label>
+            <s xml:lang="fo" cert="high" xml:id="yryandqnnj">Eftir vanligum løgfrøðisligum reglum er tað landsstýrismaðurin, sum hevur próvbyrðuna um, at ein stuðulstreyt ikki er hildin.</s>
+          </p>
+          <p>
+            <label>Ad. § 13.</label>
+            <s xml:lang="fo" cert="high" xml:id="lflyx6safl">Hesin stuðul frá kommununum kann t.d. verða latin sum ókeypis grundøki ella bygningur, tá skúli verður bygdur ella útbygdur.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="hnjdujjpxb">Talan er um viðurskifti í rammulóg nr. 55 frá 14.12.1965 um býti av kommununnar parti av útreiðslunum, sum eru sett inn í yrkisskúlalógina.</s>
+            <label>(Smb. stk. 2-3).</label>
+          </p>
+          <p>
+            <label>Ad. § 14.</label>
+            <s xml:lang="fo" cert="high" xml:id="khplef2iif">Talan er um stuðul, sum verður goldin til sjálva undirvísingina í yrkisskúlunum.</s>
+            <s xml:lang="fo" cert="high" xml:id="bywexvnwoq">Um ein partur av undirvísingarútreiðslunum verður fíggjaður av øðrum, verður frammanfyri nevndi stuðul minkaður tilsvarandi.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <label>Ad. § 15.</label>
+            <s xml:lang="fo" cert="high" xml:id="szfl52oo3l">“Annað virksemi” skal hava eitt náttúrligt tilknýti til skúlans virki annars.</s>
+            <label>(Smb. stk. 1).</label>
+            <s xml:lang="fo" cert="high" xml:id="emtcwbjjck">Her er hugsað um bæði privatar og almennar útbjóðarar.</s>
+            <label>(Smb. stk. 2).</label>
+          </p>
+          <p>
+            <label>Ad. § 16.</label>
+            <s xml:lang="fo" cert="high" xml:id="laauif7tpc">Slíkur stuðul kann verða neyðugur, tá ið skúli fer undir ávíst royndarvirksemi.</s>
+            <s xml:lang="fo" cert="high" xml:id="eaeqd4pzfs">Stuðul til slíkar verkætlanir eigur, við støði í einari eftirmeting, at koma undirvísingarvirkseminum, skúlaverkinum sum heild og vinnuni til gagns.</s>
+          </p>
+          <p>
+            <label>Ad. § 17.</label>
+            <s xml:lang="fo" cert="high" xml:id="piuthxhxp5">Í løtuni er tað landsstýrismaðurin í fíggjarmálum, sum hevur samráðingarrættin við yrkisfeløgini.</s>
+          </p>
+          <p>
+            <label>Ad. § 18.</label>
+            <s xml:lang="fo" cert="high" xml:id="z73ynjaz2w">Av fíggjarligum og praktiskum orsøkum er tað ynskiligt, at yrkisskúlarnir hava felags fyrisitingarliga skipan, herímillum á roknskapar- og edv-økinum.</s>
+          </p>
+          <p>
+            <label>Ad. § 19.</label>
+            <s xml:lang="fo" cert="high" xml:id="sf2kafp3gh">Viðvíkjandi roknskaparviðurskiftum skulu sjálvsognarstovnar fylgja reglunum um almenna roknskaparhaldið.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="zimx6uvzof">Løggildugur grannskoðari er felagsheiti fyri allar góðkendar grannskoðarar.</s>
+            <label>(Smb. stk. 2).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="ooqikfrp3l">Talan er um upplýsingar, sum landsgrannskoðanin skal nýta í sambandi við fíggjarløgtingslógina.</s>
+            <label>(Smb. stk. 3).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="xsfbyuhlxs">Her hevur landsstýrismaðurin heimild at nýta § 9, stk. 2 og 3.</s>
+            <label>(Smb. stk. 4).</label>
+          </p>
+          <p>
+            <label>Ad. § 20.</label>
+            <s xml:lang="fo" cert="high" xml:id="v6sgqf5fm4">Mannagongdin í kærumálum eftir hesi lóg fylgir teimum reglum, sum nýttar verða í undirvísingar- og útbúgvingarmálum annars.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <label>Ad. § 21.</label>
+            <s xml:lang="fo" cert="high" xml:id="eexvegtppw">Miðað er ímóti, at lógin verður sett í gildi samstundis sum lógin um yrkisútbúgvingar verður sett í gildi.</s>
+            <label>(Smb. stk. 1).</label>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="zrewazf7bt">Viðtøkurnar fyri yrkisskúlarnar skulu gerast eftir gjøllari reglum, sum landsstýrismaðurin, smb. § 3, stk. 1, kann áseta.</s>
+            <label>(Smb. stk. 3).</label>
+          </p>
+          <p rend="bold italic underline">
+            <seg xml:lang="fo">Hesi hava fingið eitt eintak av álitinum um yrkiskúlaskipan til ummælis:</seg>
+          </p>
+          <label>1)</label>
+          <item>Tekniski Skúlin í Havn</item>
+          <label>2)</label>
+          <item>Lærarafelagið við Tekniska Skúla í Havn</item>
+          <label>3)</label>
+          <item>Havnar Handverksmeistarafelag</item>
+          <label>4)</label>
+          <item>Havnar Handverkarafelag</item>
+          <label>5)</label>
+          <item>Tórshavnar kommuna</item>
+          <label>6)</label>
+          <item>Føroya Handverksmeistarafelag</item>
+          <label>7)</label>
+          <item>Føroya Handverkarafelag</item>
+          <label>8)</label>
+          <item>Tekniski Skúlin í Klaksvík</item>
+          <label>9)</label>
+          <item>Lærarafelagið við Tekniska Skúla í Klaksvík</item>
+          <label>10)</label>
+          <item>Klaksvíkar Handverksmeistarafelag</item>
+          <label>11)</label>
+          <item>Klaksvíkar Handverkarafelag</item>
+          <label>12)</label>
+          <item>Eysturoyar Handverksmeistarafelag</item>
+          <label>13)</label>
+          <item>Skála Handverkarafelag</item>
+          <label>14)</label>
+          <item>Fyglafjarðar Handverkarafelag</item>
+          <label>15)</label>
+          <item>Nes Handverkarafelag</item>
+          <label>16)</label>
+          <item>Kalksvíkar kommuna</item>
+          <label>17)</label>
+          <item>Maskinmeistarafelagið</item>
+          <label>18)</label>
+          <item>Fiskivinnuskúlin</item>
+          <label>19)</label>
+          <item>Lærarafelagið við Fiskivinnuskúlan</item>
+          <label>20)</label>
+          <item>Kristian á Neystabø, form. í útbúgvingarráðnum í Fiskivinnuskúlanum</item>
+          <label>21)</label>
+          <item>Leivur Harryson, landsgrannskoðari</item>
+          <label>22)</label>
+          <item>Føroya Læruráð</item>
+          <label>23)</label>
+          <item>Føroya handilsskúli</item>
+          <label>24)</label>
+          <item>Lærarafelagið við Føroya Handilsskúla</item>
+          <label>25)</label>
+          <item>Handilsskúlin á Kambsdali</item>
+          <label>26)</label>
+          <item>Lærarafelagið við Handilsskúlan á Kambsdali</item>
+          <label>27)</label>
+          <item>Føroya Keypmannafelag</item>
+          <label>28)</label>
+          <item>Starvsmannafelagið</item>
+          <label>29)</label>
+          <item>S&amp;K-felagið</item>
+          <label>30)</label>
+          <item>Fuglafjarðar kommuna</item>
+          <label>31)</label>
+          <item>Føroya Kommunufelag</item>
+          <label>32)</label>
+          <item>Føroya Arbeiðsgevarafelag</item>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

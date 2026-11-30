@@ -1,0 +1,122 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fo">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Uppskot til løgtingslóg um broyting í løgtingslóg um ferðagjald</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Rani Høgnason Hansen</publisher>
+        <idno type="url">https://github.com/hoegnason/tingmal</idno>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</licence>
+          <p>This TEI file is part of the "Tingmál" dataset of digitised Faroese parliamentary documents. The structured markup and annotations are original work by the publisher.</p>
+          <p>Original content is used here under §9 of the Faroese Copyright Act (upphavsrettarlógin), which permits reproduction of public legislative documents.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="parliamentary_document">
+          <publisher>Føroya Løgting</publisher>
+          <ref target="https://www.logting.fo/documents/3970"/>
+          <note type="source_format">PDF document, machine-readable text</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <correction>
+          <p>Automatically extracted from PDF using bill_extractor. Text content is machine-readable; no OCR was used.</p>
+        </correction>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <table rend="left align-right">
+        <row>
+          <cell rend="meta-cell">J.Nr.:</cell>
+          <cell rend="meta-cell">2520-37/93</cell>
+        </row>
+        <row>
+          <cell rend="meta-cell">Viðgjørt:</cell>
+          <cell rend="meta-cell">DMK/pm</cell>
+        </row>
+      </table>
+      <space dim="vertical"/>
+      <ab>
+        <ab rend="bold center">Uppskot</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">til</ab>
+        <space dim="vertical"/>
+        <ab rend="bold center">løgtingslóg um broyting í løgtingslóg um ferðagjald</ab>
+      </ab>
+      <space dim="vertical"/>
+      <div type="chapter" n="0">
+        <div type="bill-section" n="§ 1.">
+          <head rend="bold center">§ 1</head>
+          <p>
+            <seg>Í løgtingslóg nr. 37 frá 26. mai 1988 um ferðagjald við seinni broytingum verða gjørdar hesar broytingar:</seg>
+          </p>
+          <list>
+            <label>1)</label>
+            <item>
+              <p>
+                <s xml:id="jlt2cenz2b">Í § 1, stk. 5 verður "Føroya Gjaldstova" broytt til: "Toll- og Skattstova Føroya".</s>
+              </p>
+            </item>
+            <label>2)</label>
+            <item>
+              <p>
+                <seg>Eftir § 4 verður sett sum § 4a:</seg>
+              </p>
+              <q>
+                <p>
+                  <label rend="bold">§ 4a.</label>
+                  <s xml:id="jmqtlajuzl">Toll- og Skattstova Føroya hevur heimild til at kanna roknskapartilfar og brævaskifti v.m. hjá teimum í § 1 nevndu flutningsfyritøkum og umboðsfólkum teirra í Føroyum.</s>
+                </p>
+                <p>
+                  <label rend="italic">Stk. 2.</label>
+                  <s xml:id="qbpfbyn5lt">Tilfarið, ið er nevnt í 1. stk., skal eftir áheitan frá Toll- og Skattstovu Føroya latast Toll- og Skattstovu Føroya.</s>
+                </p>
+              </q>
+            </item>
+          </list>
+        </div>
+        <div type="bill-section" n="§ 2.">
+          <head rend="bold center">§ 2</head>
+          <p>
+            <s xml:id="la2sidbbqs">Henda lóg kemur í gildi dagin eftir, at hon er kunngjørd.</s>
+            <s xml:id="e6c3bpkvhj">Samstundis fer danski teksturin í løgtingslóg nr. 37 frá 26. mai 1988 við seinni broytingum úr gildi.</s>
+          </p>
+        </div>
+      </div>
+      <div type="chapter">
+        <head rend="bold">Almennar viðmerkingar</head>
+        <div type="section" n="0">
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="pknhfkcyil">Uppskotið gongur í stuttum út uppá at gera tær broytingar, sum eru neyðugar fyri at Toll-og Skattstovan við kanningum kann útinna tað eftirlit, sum tørvur er á í sambandi við fyrisitingina av lógini.</s>
+          </p>
+          <p>
+            <s xml:lang="fo" cert="high" xml:id="xlkxywahkb">Uppskotið hevur ikki eyka útreiðslur við sær.</s>
+          </p>
+        </div>
+        <div type="section">
+          <head rend="bold">Viðmerkingar til tær einstøku broytingarnar</head>
+          <p>
+            <label>Ad. 1)</label>
+            <s xml:lang="fo" cert="high" xml:id="w5lzces27t">Pantiheimildin skal framyvir vera hjá Toll- og Skattstovu Føroya.</s>
+            <s xml:lang="fo" cert="high" xml:id="juollbyx5a">Tí er neyðugt við hesi broyting.</s>
+          </p>
+          <p>
+            <label>Ad. 2)</label>
+            <s xml:lang="fo" cert="high" xml:id="wsulr3r34p">Uppskotið gongur út uppá at fáa heimild til at kanna øll skjøl hjá teimum fyritøkum, ið hava skyldu at gjalda ferðagjald til landskassan.</s>
+          </p>
+          <!-- TODO: fix signature extraction
+          <p>
+            <s xml:lang="fo"><hi rend="bold">Karsten Hansen </hi>landsstýrismaður / Petur Alberg Lamhauge</s>
+          </p>
+          -->
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
